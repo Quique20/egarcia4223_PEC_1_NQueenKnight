@@ -27,6 +27,16 @@ public class Posicion {
         return "" + colChar + filaNum;
     }
 
+    public boolean esBorde(int tamanyoTablero) {
+        return _fila == 0 || _fila == tamanyoTablero - 1
+                || _col == 0 || _col == tamanyoTablero - 1;
+    }
+
+    @Override
+    public String toString() {
+        return toCoordenada();
+    }
+
     // Dicta si las posiciones son válidas o no
     public static Posicion parsePosition(String input, int _tamanyoTablero) {
         input = input.trim().toLowerCase();
