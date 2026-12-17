@@ -21,6 +21,12 @@ public class Posicion {
         return _col;
     }
 
+    public String toCoordenada() {
+        char colChar = (char) ('a' + _col);
+        int filaNum = _fila + 1;
+        return "" + colChar + filaNum;
+    }
+
     // Dicta si las posiciones son válidas o no
     public static Posicion parsePosition(String input, int _tamanyoTablero) {
         input = input.trim().toLowerCase();

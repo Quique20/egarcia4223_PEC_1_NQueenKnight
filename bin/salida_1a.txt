@@ -1,0 +1,5 @@
+1: a1 b7 c5 d8 e2 f4 g6 h3
+2: a1 b7 c4 d6 e8 f2 g5 h3
+3: a1 b6 c8 d3 e7 f4 g2 h5
+4: a1 b5 c8 d6 e3 f7 g2 h4
+Total de soluciones: 4
